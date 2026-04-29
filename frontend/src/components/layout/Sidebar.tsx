@@ -9,6 +9,7 @@ import {
   Network,
   Lightbulb,
   PlusCircle,
+  FileSpreadsheet,
 } from "lucide-react";
 import { clsx } from "clsx";
 
@@ -19,6 +20,7 @@ const navItems = [
   { href: "/search", label: "Search", icon: Search },
   { href: "/graph", label: "Mind Map", icon: Network },
   { href: "/advisor", label: "Wise Advisor", icon: Lightbulb },
+  { href: "/insurance-comparison", label: "保險比較", icon: FileSpreadsheet },
 ];
 
 export function Sidebar() {
